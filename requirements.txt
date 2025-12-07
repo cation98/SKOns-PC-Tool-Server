@@ -1,0 +1,22 @@
+# Django & DRF
+Django>=5.0,<5.1
+djangorestframework>=3.15,<3.16
+djangorestframework-simplejwt>=5.3,<5.4
+
+# Database
+psycopg2-binary>=2.9,<3.0
+
+# CORS
+django-cors-headers>=4.3,<4.4
+
+# Environment
+python-dotenv>=1.0,<1.1
+
+# Filtering & Search
+django-filter>=24.0,<25.0
+
+# Development
+ipython>=8.0
+
+# Production
+gunicorn>=21.0,<22.0
